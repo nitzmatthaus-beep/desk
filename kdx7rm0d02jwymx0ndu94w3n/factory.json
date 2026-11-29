@@ -1,9 +1,9 @@
 {
  "schema": "desk.factory.v1",
  "mode": "PAPER",
- "generated": "2026-11-29T23:16:09+01:00",
- "generated_label": "29.11.2026 23:16 Rom",
- "pipeline_updated": "2026-11-29T23:09:01+01:00",
+ "generated": "2026-11-30T00:14:04+01:00",
+ "generated_label": "30.11.2026 00:14 Rom",
+ "pipeline_updated": "2026-11-30T00:09:01+01:00",
  "budget_day_utc": "2026-11-29",
  "budget_used": 2,
  "budget_total": 2,
@@ -20,7 +20,7 @@
  "regime_longs_allowed": false,
  "regime_shorts_allowed": true,
  "regime_day": "2026-11-28",
- "regime_as_of": "29.11 23:12",
+ "regime_as_of": "30.11 00:03",
  "regime_note": "BTC nur Regime-Filter, nie gehandelt",
  "n_specs": 73,
  "n_queue": 11,
@@ -1645,5 +1645,5 @@
    "text": "PAPER only: keine Orders, keine Keys"
   }
  ],
- "fingerprint": "15b76f342aee48c0"
+ "fingerprint": "4397f8528081bced"
 }
