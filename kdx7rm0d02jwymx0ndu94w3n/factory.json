@@ -1,15 +1,15 @@
 {
  "schema": "desk.factory.v1",
  "mode": "PAPER",
- "generated": "2026-11-30T00:14:04+01:00",
- "generated_label": "30.11.2026 00:14 Rom",
- "pipeline_updated": "2026-11-30T00:09:01+01:00",
- "budget_day_utc": "2026-11-29",
+ "generated": "2026-11-30T01:14:03+01:00",
+ "generated_label": "30.11.2026 01:14 Rom",
+ "pipeline_updated": "2026-11-30T01:09:01+01:00",
+ "budget_day_utc": "2026-11-30",
  "budget_used": 2,
  "budget_total": 2,
  "budget_remaining": 0,
  "budget_rule": "2 Einheiten je UTC-Tag; vorab festgeschriebene Familie <=4 Varianten = 1 Einheit; DSR-N zaehlt jede Variante",
- "dsr_n": 322,
+ "dsr_n": 328,
  "gate_sharpe_gt": 1.0,
  "gate_dsr_gt": 0.95,
  "gate_pbo_lt": 0.3,
@@ -20,11 +20,11 @@
  "regime_longs_allowed": false,
  "regime_shorts_allowed": true,
  "regime_day": "2026-11-28",
- "regime_as_of": "30.11 00:03",
+ "regime_as_of": "30.11 01:06",
  "regime_note": "BTC nur Regime-Filter, nie gehandelt",
  "n_specs": 73,
- "n_queue": 11,
- "n_scored": 42,
+ "n_queue": 9,
+ "n_scored": 48,
  "n_pass": 0,
  "counts": [
   {
@@ -41,7 +41,7 @@
   },
   {
    "status": "QUEUED",
-   "n": 11
+   "n": 9
   },
   {
    "status": "REJECTED_CROSS_SECTIONAL",
@@ -53,7 +53,7 @@
   },
   {
    "status": "SCORED",
-   "n": 14
+   "n": 16
   },
   {
    "status": "SCORED_MANUAL",
@@ -62,28 +62,12 @@
  ],
  "queue": [
   {
-   "id": "AUTOGEN-V1-G13",
-   "name": "ETH ETF inflow top percentile",
-   "family": "AUTOGEN-V1-G13",
-   "units_needed": 1,
-   "queued_at": "2026-11-24T13:09:01+01:00",
-   "waiting": "budget"
-  },
-  {
-   "id": "AUTOGEN-V1-G14",
-   "name": "ETH ETF outflow capitulation rebound",
-   "family": "AUTOGEN-V1-G14",
-   "units_needed": 1,
-   "queued_at": "2026-11-24T13:09:01+01:00",
-   "waiting": null
-  },
-  {
    "id": "AUTOGEN-V1-G15",
    "name": "Stablecoin mint surge (30d z), 2-day hold",
    "family": "AUTOGEN-V1-G15",
    "units_needed": 1,
    "queued_at": "2026-11-24T13:09:01+01:00",
-   "waiting": null
+   "waiting": "budget"
   },
   {
    "id": "AUTOGEN-V1-G16",
@@ -1113,33 +1097,93 @@
   },
   {
    "id": "AUTOGEN-V1-G13",
-   "variant": null,
    "name": "ETH ETF inflow top percentile",
    "family": "AUTOGEN-V1-G13",
-   "status": "QUEUED",
-   "verdict": null,
-   "sharpe": null,
-   "dsr": null,
-   "pbo": null,
-   "max_dd": null,
-   "closes": null,
+   "status": "SCORED",
    "diagnostic": true,
-   "scored_at": null
+   "variant": 0,
+   "verdict": "FAIL",
+   "sharpe": -0.1468,
+   "dsr": 0.0018,
+   "pbo": 0.6,
+   "max_dd": 0.533,
+   "closes": 71,
+   "scored_at": "2026-11-30T01:09:01+01:00"
+  },
+  {
+   "id": "AUTOGEN-V1-G13",
+   "name": "ETH ETF inflow top percentile",
+   "family": "AUTOGEN-V1-G13",
+   "status": "SCORED",
+   "diagnostic": true,
+   "variant": 1,
+   "verdict": "FAIL",
+   "sharpe": -0.145,
+   "dsr": 0.0014,
+   "pbo": 0.6,
+   "max_dd": 0.4954,
+   "closes": 62,
+   "scored_at": "2026-11-30T01:09:01+01:00"
+  },
+  {
+   "id": "AUTOGEN-V1-G13",
+   "name": "ETH ETF inflow top percentile",
+   "family": "AUTOGEN-V1-G13",
+   "status": "SCORED",
+   "diagnostic": true,
+   "variant": 2,
+   "verdict": "FAIL",
+   "sharpe": 0.2065,
+   "dsr": 0.0068,
+   "pbo": 0.6,
+   "max_dd": 0.4432,
+   "closes": 47,
+   "scored_at": "2026-11-30T01:09:01+01:00"
   },
   {
    "id": "AUTOGEN-V1-G14",
-   "variant": null,
    "name": "ETH ETF outflow capitulation rebound",
    "family": "AUTOGEN-V1-G14",
-   "status": "QUEUED",
-   "verdict": null,
-   "sharpe": null,
-   "dsr": null,
-   "pbo": null,
-   "max_dd": null,
-   "closes": null,
+   "status": "SCORED",
    "diagnostic": true,
-   "scored_at": null
+   "variant": 0,
+   "verdict": "FAIL",
+   "sharpe": -0.1667,
+   "dsr": 0.0035,
+   "pbo": 0.9143,
+   "max_dd": 0.6181,
+   "closes": 93,
+   "scored_at": "2026-11-30T01:09:01+01:00"
+  },
+  {
+   "id": "AUTOGEN-V1-G14",
+   "name": "ETH ETF outflow capitulation rebound",
+   "family": "AUTOGEN-V1-G14",
+   "status": "SCORED",
+   "diagnostic": true,
+   "variant": 1,
+   "verdict": "FAIL",
+   "sharpe": -0.5798,
+   "dsr": 0.0005,
+   "pbo": 0.9143,
+   "max_dd": 0.5202,
+   "closes": 79,
+   "scored_at": "2026-11-30T01:09:01+01:00"
+  },
+  {
+   "id": "AUTOGEN-V1-G14",
+   "name": "ETH ETF outflow capitulation rebound",
+   "family": "AUTOGEN-V1-G14",
+   "status": "SCORED",
+   "diagnostic": true,
+   "variant": 2,
+   "verdict": "FAIL",
+   "sharpe": -0.2977,
+   "dsr": 0.0015,
+   "pbo": 0.9143,
+   "max_dd": 0.4342,
+   "closes": 56,
+   "scored_at": "2026-11-30T01:09:01+01:00"
   },
   {
    "id": "AUTOGEN-V1-G15",
@@ -1645,5 +1689,5 @@
    "text": "PAPER only: keine Orders, keine Keys"
   }
  ],
- "fingerprint": "4397f8528081bced"
+ "fingerprint": "10117e4cb24e340d"
 }
