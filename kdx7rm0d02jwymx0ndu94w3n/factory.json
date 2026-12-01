@@ -1,15 +1,15 @@
 {
  "schema": "desk.factory.v1",
  "mode": "PAPER",
- "generated": "2026-12-01T00:16:40+01:00",
- "generated_label": "01.12.2026 00:16 Rom",
- "pipeline_updated": "2026-12-01T00:09:01+01:00",
- "budget_day_utc": "2026-11-30",
+ "generated": "2026-12-01T01:14:03+01:00",
+ "generated_label": "01.12.2026 01:14 Rom",
+ "pipeline_updated": "2026-12-01T01:09:01+01:00",
+ "budget_day_utc": "2026-12-01",
  "budget_used": 2,
  "budget_total": 2,
  "budget_remaining": 0,
  "budget_rule": "2 Einheiten je UTC-Tag; vorab festgeschriebene Familie <=4 Varianten = 1 Einheit; DSR-N zaehlt jede Variante",
- "dsr_n": 328,
+ "dsr_n": 334,
  "gate_sharpe_gt": 1.0,
  "gate_dsr_gt": 0.95,
  "gate_pbo_lt": 0.3,
@@ -20,11 +20,11 @@
  "regime_longs_allowed": false,
  "regime_shorts_allowed": true,
  "regime_day": "2026-11-29",
- "regime_as_of": "01.12 00:06",
+ "regime_as_of": "01.12 01:05",
  "regime_note": "BTC nur Regime-Filter, nie gehandelt",
  "n_specs": 73,
- "n_queue": 9,
- "n_scored": 48,
+ "n_queue": 7,
+ "n_scored": 54,
  "n_pass": 0,
  "counts": [
   {
@@ -41,7 +41,7 @@
   },
   {
    "status": "QUEUED",
-   "n": 9
+   "n": 7
   },
   {
    "status": "REJECTED_CROSS_SECTIONAL",
@@ -53,7 +53,7 @@
   },
   {
    "status": "SCORED",
-   "n": 16
+   "n": 18
   },
   {
    "status": "SCORED_MANUAL",
@@ -62,28 +62,12 @@
  ],
  "queue": [
   {
-   "id": "AUTOGEN-V1-G15",
-   "name": "Stablecoin mint surge (30d z), 2-day hold",
-   "family": "AUTOGEN-V1-G15",
-   "units_needed": 1,
-   "queued_at": "2026-11-24T13:09:01+01:00",
-   "waiting": "budget"
-  },
-  {
-   "id": "AUTOGEN-V1-G16",
-   "name": "Stablecoin mint surge (90d z), 1-day hold",
-   "family": "AUTOGEN-V1-G16",
-   "units_needed": 1,
-   "queued_at": "2026-11-24T13:09:01+01:00",
-   "waiting": null
-  },
-  {
    "id": "AUTOGEN-V1-G17",
    "name": "BTC exchange withdrawal surge",
    "family": "AUTOGEN-V1-G17",
    "units_needed": 1,
    "queued_at": "2026-11-24T13:09:01+01:00",
-   "waiting": null
+   "waiting": "budget"
   },
   {
    "id": "AUTOGEN-V1-G18",
@@ -1187,33 +1171,93 @@
   },
   {
    "id": "AUTOGEN-V1-G15",
-   "variant": null,
    "name": "Stablecoin mint surge (30d z), 2-day hold",
    "family": "AUTOGEN-V1-G15",
-   "status": "QUEUED",
-   "verdict": null,
-   "sharpe": null,
-   "dsr": null,
-   "pbo": null,
-   "max_dd": null,
-   "closes": null,
+   "status": "SCORED",
    "diagnostic": true,
-   "scored_at": null
+   "variant": 0,
+   "verdict": "FAIL",
+   "sharpe": 0.0903,
+   "dsr": 0.0103,
+   "pbo": 0.5571,
+   "max_dd": 0.5913,
+   "closes": 65,
+   "scored_at": "2026-12-01T01:09:01+01:00"
+  },
+  {
+   "id": "AUTOGEN-V1-G15",
+   "name": "Stablecoin mint surge (30d z), 2-day hold",
+   "family": "AUTOGEN-V1-G15",
+   "status": "SCORED",
+   "diagnostic": true,
+   "variant": 1,
+   "verdict": "FAIL",
+   "sharpe": 0.0518,
+   "dsr": 0.0075,
+   "pbo": 0.5571,
+   "max_dd": 0.5919,
+   "closes": 54,
+   "scored_at": "2026-12-01T01:09:01+01:00"
+  },
+  {
+   "id": "AUTOGEN-V1-G15",
+   "name": "Stablecoin mint surge (30d z), 2-day hold",
+   "family": "AUTOGEN-V1-G15",
+   "status": "SCORED",
+   "diagnostic": true,
+   "variant": 2,
+   "verdict": "FAIL",
+   "sharpe": 0.41,
+   "dsr": 0.0235,
+   "pbo": 0.5571,
+   "max_dd": 0.4412,
+   "closes": 42,
+   "scored_at": "2026-12-01T01:09:01+01:00"
   },
   {
    "id": "AUTOGEN-V1-G16",
-   "variant": null,
    "name": "Stablecoin mint surge (90d z), 1-day hold",
    "family": "AUTOGEN-V1-G16",
-   "status": "QUEUED",
-   "verdict": null,
-   "sharpe": null,
-   "dsr": null,
-   "pbo": null,
-   "max_dd": null,
-   "closes": null,
+   "status": "SCORED",
    "diagnostic": true,
-   "scored_at": null
+   "variant": 0,
+   "verdict": "FAIL",
+   "sharpe": -0.0852,
+   "dsr": 0.0023,
+   "pbo": 0.1,
+   "max_dd": 0.5305,
+   "closes": 65,
+   "scored_at": "2026-12-01T01:09:01+01:00"
+  },
+  {
+   "id": "AUTOGEN-V1-G16",
+   "name": "Stablecoin mint surge (90d z), 1-day hold",
+   "family": "AUTOGEN-V1-G16",
+   "status": "SCORED",
+   "diagnostic": true,
+   "variant": 1,
+   "verdict": "FAIL",
+   "sharpe": 0.4749,
+   "dsr": 0.0219,
+   "pbo": 0.1,
+   "max_dd": 0.363,
+   "closes": 53,
+   "scored_at": "2026-12-01T01:09:01+01:00"
+  },
+  {
+   "id": "AUTOGEN-V1-G16",
+   "name": "Stablecoin mint surge (90d z), 1-day hold",
+   "family": "AUTOGEN-V1-G16",
+   "status": "SCORED",
+   "diagnostic": true,
+   "variant": 2,
+   "verdict": "FAIL",
+   "sharpe": 0.003,
+   "dsr": 0.0053,
+   "pbo": 0.1,
+   "max_dd": 0.4032,
+   "closes": 42,
+   "scored_at": "2026-12-01T01:09:01+01:00"
   },
   {
    "id": "AUTOGEN-V1-G17",
@@ -1689,5 +1733,5 @@
    "text": "PAPER only: keine Orders, keine Keys"
   }
  ],
- "fingerprint": "d8c75f43d3d3d14e"
+ "fingerprint": "18fcb70288226238"
 }
