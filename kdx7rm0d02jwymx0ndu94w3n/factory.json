@@ -1,15 +1,15 @@
 {
  "schema": "desk.factory.v1",
  "mode": "PAPER",
- "generated": "2026-12-02T00:14:04+01:00",
- "generated_label": "02.12.2026 00:14 Rom",
- "pipeline_updated": "2026-12-02T00:09:01+01:00",
- "budget_day_utc": "2026-12-01",
+ "generated": "2026-12-02T01:14:04+01:00",
+ "generated_label": "02.12.2026 01:14 Rom",
+ "pipeline_updated": "2026-12-02T01:09:01+01:00",
+ "budget_day_utc": "2026-12-02",
  "budget_used": 2,
  "budget_total": 2,
  "budget_remaining": 0,
  "budget_rule": "2 Einheiten je UTC-Tag; vorab festgeschriebene Familie <=4 Varianten = 1 Einheit; DSR-N zaehlt jede Variante",
- "dsr_n": 334,
+ "dsr_n": 340,
  "gate_sharpe_gt": 1.0,
  "gate_dsr_gt": 0.95,
  "gate_pbo_lt": 0.3,
@@ -20,11 +20,11 @@
  "regime_longs_allowed": false,
  "regime_shorts_allowed": true,
  "regime_day": "2026-11-30",
- "regime_as_of": "02.12 00:08",
+ "regime_as_of": "02.12 01:09",
  "regime_note": "BTC nur Regime-Filter, nie gehandelt",
  "n_specs": 73,
- "n_queue": 7,
- "n_scored": 54,
+ "n_queue": 5,
+ "n_scored": 60,
  "n_pass": 0,
  "counts": [
   {
@@ -41,7 +41,7 @@
   },
   {
    "status": "QUEUED",
-   "n": 7
+   "n": 5
   },
   {
    "status": "REJECTED_CROSS_SECTIONAL",
@@ -53,7 +53,7 @@
   },
   {
    "status": "SCORED",
-   "n": 18
+   "n": 20
   },
   {
    "status": "SCORED_MANUAL",
@@ -62,28 +62,12 @@
  ],
  "queue": [
   {
-   "id": "AUTOGEN-V1-G17",
-   "name": "BTC exchange withdrawal surge",
-   "family": "AUTOGEN-V1-G17",
-   "units_needed": 1,
-   "queued_at": "2026-11-24T13:09:01+01:00",
-   "waiting": "budget"
-  },
-  {
-   "id": "AUTOGEN-V1-G18",
-   "name": "ETH exchange withdrawal surge, 2-day hold",
-   "family": "AUTOGEN-V1-G18",
-   "units_needed": 1,
-   "queued_at": "2026-11-24T13:09:01+01:00",
-   "waiting": null
-  },
-  {
    "id": "AUTOGEN-V1-G19",
    "name": "BTC exchange deposit capitulation rebound",
    "family": "AUTOGEN-V1-G19",
    "units_needed": 1,
    "queued_at": "2026-11-24T13:09:01+01:00",
-   "waiting": null
+   "waiting": "budget"
   },
   {
    "id": "AUTOGEN-V1-G20",
@@ -1261,33 +1245,93 @@
   },
   {
    "id": "AUTOGEN-V1-G17",
-   "variant": null,
    "name": "BTC exchange withdrawal surge",
    "family": "AUTOGEN-V1-G17",
-   "status": "QUEUED",
-   "verdict": null,
-   "sharpe": null,
-   "dsr": null,
-   "pbo": null,
-   "max_dd": null,
-   "closes": null,
+   "status": "SCORED",
    "diagnostic": true,
-   "scored_at": null
+   "variant": 0,
+   "verdict": "FAIL",
+   "sharpe": -0.201,
+   "dsr": 0.0017,
+   "pbo": 0.7857,
+   "max_dd": 0.5339,
+   "closes": 76,
+   "scored_at": "2026-12-02T01:09:01+01:00"
+  },
+  {
+   "id": "AUTOGEN-V1-G17",
+   "name": "BTC exchange withdrawal surge",
+   "family": "AUTOGEN-V1-G17",
+   "status": "SCORED",
+   "diagnostic": true,
+   "variant": 1,
+   "verdict": "FAIL",
+   "sharpe": -0.4381,
+   "dsr": 0.0004,
+   "pbo": 0.7857,
+   "max_dd": 0.5224,
+   "closes": 58,
+   "scored_at": "2026-12-02T01:09:01+01:00"
+  },
+  {
+   "id": "AUTOGEN-V1-G17",
+   "name": "BTC exchange withdrawal surge",
+   "family": "AUTOGEN-V1-G17",
+   "status": "SCORED",
+   "diagnostic": true,
+   "variant": 2,
+   "verdict": "FAIL",
+   "sharpe": -0.6697,
+   "dsr": 0.0001,
+   "pbo": 0.7857,
+   "max_dd": 0.5015,
+   "closes": 44,
+   "scored_at": "2026-12-02T01:09:01+01:00"
   },
   {
    "id": "AUTOGEN-V1-G18",
-   "variant": null,
    "name": "ETH exchange withdrawal surge, 2-day hold",
    "family": "AUTOGEN-V1-G18",
-   "status": "QUEUED",
-   "verdict": null,
-   "sharpe": null,
-   "dsr": null,
-   "pbo": null,
-   "max_dd": null,
-   "closes": null,
+   "status": "SCORED",
    "diagnostic": true,
-   "scored_at": null
+   "variant": 0,
+   "verdict": "FAIL",
+   "sharpe": -0.2222,
+   "dsr": 0.0026,
+   "pbo": 0.4857,
+   "max_dd": 0.4849,
+   "closes": 73,
+   "scored_at": "2026-12-02T01:09:01+01:00"
+  },
+  {
+   "id": "AUTOGEN-V1-G18",
+   "name": "ETH exchange withdrawal surge, 2-day hold",
+   "family": "AUTOGEN-V1-G18",
+   "status": "SCORED",
+   "diagnostic": true,
+   "variant": 1,
+   "verdict": "FAIL",
+   "sharpe": 0.2453,
+   "dsr": 0.0123,
+   "pbo": 0.4857,
+   "max_dd": 0.3303,
+   "closes": 59,
+   "scored_at": "2026-12-02T01:09:01+01:00"
+  },
+  {
+   "id": "AUTOGEN-V1-G18",
+   "name": "ETH exchange withdrawal surge, 2-day hold",
+   "family": "AUTOGEN-V1-G18",
+   "status": "SCORED",
+   "diagnostic": true,
+   "variant": 2,
+   "verdict": "FAIL",
+   "sharpe": -0.1521,
+   "dsr": 0.0021,
+   "pbo": 0.4857,
+   "max_dd": 0.3636,
+   "closes": 46,
+   "scored_at": "2026-12-02T01:09:01+01:00"
   },
   {
    "id": "AUTOGEN-V1-G19",
@@ -1733,5 +1777,5 @@
    "text": "PAPER only: keine Orders, keine Keys"
   }
  ],
- "fingerprint": "ee46cb5fa460a03a"
+ "fingerprint": "170ce2ec0b5ae9da"
 }
