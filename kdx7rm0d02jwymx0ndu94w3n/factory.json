@@ -1,15 +1,15 @@
 {
  "schema": "desk.factory.v1",
  "mode": "PAPER",
- "generated": "2026-12-05T00:14:05+01:00",
- "generated_label": "05.12.2026 00:14 Rom",
- "pipeline_updated": "2026-12-05T00:09:01+01:00",
- "budget_day_utc": "2026-12-04",
- "budget_used": 2,
+ "generated": "2026-12-05T01:27:06+01:00",
+ "generated_label": "05.12.2026 01:27 Rom",
+ "pipeline_updated": "2026-12-05T01:19:01+01:00",
+ "budget_day_utc": "2026-12-05",
+ "budget_used": 1,
  "budget_total": 2,
- "budget_remaining": 0,
+ "budget_remaining": 1,
  "budget_rule": "2 Einheiten je UTC-Tag; vorab festgeschriebene Familie <=4 Varianten = 1 Einheit; DSR-N zaehlt jede Variante",
- "dsr_n": 352,
+ "dsr_n": 355,
  "gate_sharpe_gt": 1.0,
  "gate_dsr_gt": 0.95,
  "gate_pbo_lt": 0.3,
@@ -20,11 +20,11 @@
  "regime_longs_allowed": false,
  "regime_shorts_allowed": true,
  "regime_day": "2026-12-03",
- "regime_as_of": "05.12 00:05",
+ "regime_as_of": "05.12 01:05",
  "regime_note": "BTC nur Regime-Filter, nie gehandelt",
  "n_specs": 73,
- "n_queue": 1,
- "n_scored": 72,
+ "n_queue": 0,
+ "n_scored": 75,
  "n_pass": 0,
  "counts": [
   {
@@ -40,10 +40,6 @@
    "n": 4
   },
   {
-   "status": "QUEUED",
-   "n": 1
-  },
-  {
    "status": "REJECTED_CROSS_SECTIONAL",
    "n": 5
   },
@@ -53,23 +49,14 @@
   },
   {
    "status": "SCORED",
-   "n": 24
+   "n": 25
   },
   {
    "status": "SCORED_MANUAL",
    "n": 2
   }
  ],
- "queue": [
-  {
-   "id": "AUTOGEN-V1-G23",
-   "name": "BTC + ETH ETF joint inflow",
-   "family": "AUTOGEN-V1-G23",
-   "units_needed": 1,
-   "queued_at": "2026-11-24T13:09:01+01:00",
-   "waiting": "budget"
-  }
- ],
+ "queue": [],
  "candidates": [
   {
    "id": "ATLAS-B09-ILLIQ",
@@ -1483,18 +1470,48 @@
   },
   {
    "id": "AUTOGEN-V1-G23",
-   "variant": null,
    "name": "BTC + ETH ETF joint inflow",
    "family": "AUTOGEN-V1-G23",
-   "status": "QUEUED",
-   "verdict": null,
-   "sharpe": null,
-   "dsr": null,
-   "pbo": null,
-   "max_dd": null,
-   "closes": null,
+   "status": "SCORED",
    "diagnostic": true,
-   "scored_at": null
+   "variant": 0,
+   "verdict": "FAIL",
+   "sharpe": -0.9382,
+   "dsr": 0.0001,
+   "pbo": 0.6,
+   "max_dd": 0.6028,
+   "closes": 80,
+   "scored_at": "2026-12-05T01:09:01+01:00"
+  },
+  {
+   "id": "AUTOGEN-V1-G23",
+   "name": "BTC + ETH ETF joint inflow",
+   "family": "AUTOGEN-V1-G23",
+   "status": "SCORED",
+   "diagnostic": true,
+   "variant": 1,
+   "verdict": "FAIL",
+   "sharpe": -1.1452,
+   "dsr": 0.0,
+   "pbo": 0.6,
+   "max_dd": 0.5932,
+   "closes": 73,
+   "scored_at": "2026-12-05T01:09:01+01:00"
+  },
+  {
+   "id": "AUTOGEN-V1-G23",
+   "name": "BTC + ETH ETF joint inflow",
+   "family": "AUTOGEN-V1-G23",
+   "status": "SCORED",
+   "diagnostic": true,
+   "variant": 2,
+   "verdict": "FAIL",
+   "sharpe": -1.2112,
+   "dsr": 0.0,
+   "pbo": 0.6,
+   "max_dd": 0.5649,
+   "closes": 61,
+   "scored_at": "2026-12-05T01:09:01+01:00"
   },
   {
    "id": "VEGA-E01-ARB-VESTING-v1",
@@ -1865,5 +1882,5 @@
    "text": "PAPER only: keine Orders, keine Keys"
   }
  ],
- "fingerprint": "912de88731ec0ed4"
+ "fingerprint": "0d90ddbf0405e10b"
 }
